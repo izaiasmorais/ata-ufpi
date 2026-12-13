@@ -1,0 +1,22 @@
+[project]
+name = "ata"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "httpx>=0.28",
+    "python-dotenv>=1.0",
+    "jiwer>=4.0",
+    "rouge-score>=0.1.2",
+    "bert-score>=0.3.13",
+    "pyannote.metrics>=4.0",
+    "datasets>=3.0",
+    "soundfile>=0.12",
+    "pytest>=8.0",
+    "num2words>=0.5.14",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
